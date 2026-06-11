@@ -1,0 +1,12 @@
+Remote Work Policy:
+Employees may work remotely up to three days per week with manager approval.
+ 
+Vacation Policy:
+Full-time employees receive 15 days of paid vacation per year.
+ 
+Security Policy:
+Employees must use multi-factor authentication when accessing company systems.
+ 
+Expense Policy:
+Business expenses must be submitted within 30 days with valid receipts.
+

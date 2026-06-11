@@ -1,0 +1,6 @@
+AWS security best practices include enabling multi-factor authentication (MFA), following the principle of least privilege, using IAM roles, encrypting data at rest and in transit, and continuously monitoring resources using AWS CloudTrail and AWS Config.
+
+IAM roles provide temporary credentials and reduce the need for long-term access keys.
+
+MFA adds an additional layer of security by requiring multiple authentication factors.
+

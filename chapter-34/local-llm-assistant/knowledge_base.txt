@@ -1,0 +1,9 @@
+Remote Work Policy:
+Employees may work remotely up to three days per week with manager approval.
+
+Security Policy:
+Multi-factor authentication is required for all systems.
+
+Vacation Policy:
+Employees receive 15 vacation days annually.
+
